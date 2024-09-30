@@ -38,6 +38,17 @@ Default badges and incentives, Self-customized badges?
 (Titles: Builder, Worker etc or quality based titles that people might like. How much you give likes/dislikes, how much you comment post or even create communities. How to avoid abuse?) => concluded in people/community wanting to be special and identified. Tag based badges?
 
 
+**Differences:**
+1- Mobile and Web differences are mobile and web users. 
+
+Are we going to exclude some of the features on mobile? 
+ - Post Template Creation. 
+ - How to upload image from user's mobile phone's pictures.
+ - How to write posts 
+
+Expecting Community Creators to be on Web and users to be able to post and provide them better environment to interact.
+
+**ISSUE:** mobile application requirements. 
 
 ## Functional Requirements
 ### System Requirements
