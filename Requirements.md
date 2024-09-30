@@ -54,14 +54,19 @@ Expecting Community Creators to be on Web and users to be able to post and provi
 **ISSUE:** mobile application requirements. 
 **ISSUE:** Activity Stream for communities or other users. (CREATING ACTIVITY TABLE TO SAVE ACTIVITIES IN THIS TABLE AT THE TIME OF ACITON) => NOTIFICATION WILL BE RESOLVED WITH THIS.
 
-W3C ACRIVITY STREAM (V2.2)
+W3C ACRIVITY STREAM (V2.2) => Standart Important
 
 MEETINGS:
 Agenda (numbered manner)
 Discussion for each
 Results (Actions or created issue)
 
+Next Week:
+
 Mock Up Scenario (NEXT WEEK) = what community what content [Example](https://github.com/Oguzoz1/Studyhole-Community-Management/wiki/Information-Flow-Chart-for-Scenerios-for-Study-Together-Community)
+Requirement Specification
+Milestones(ilk ders)
+Prepare your development environment
 
 **END OF CLASS 30.09.2024**
 
