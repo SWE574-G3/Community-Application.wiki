@@ -4,11 +4,40 @@
 - Should system offer a user's page specific to each user? If so, which features should be included in user's page? (create posts, save posts from other users, keep user profile info etc.)
 - Should the system put a limit on the number of communities that can be created by a community creator?
 - Can builders make their communities public/private? If so, what should be the flow to accept a new user to a private community; through application or through invitation?
-- Which media types the system should support for builders to choose from while defining the schema? (urls, geolocations, text, images etc.)
-- Should system have a certain limit for the amount of fields in schemas defined by the community creator?
+- Should system have a certain limit for the amount of fields in post templates defined by the community creator?
 - What are the needs for types of users? (Moderation, community moderation, administration etc)
 - What is a user profile and what contents there should be in a user profile?
 - What is a recommendation system? What ways to recommend?
+- Community, content(post), user recommendation?
+
+**Answer:** (based on tags? Familiar to similar activities. Such as similar communities or interacting similar posts/contents. Forcing user to choose some popular communities? Using profile to recommend communities etc. Recently popular stuff. Location based? Do not use it due to lack of quality content might not be shown to user. We don't want to have nothing if there is no history of interaction. Too strong recommendation mechanism will create a loophole. All the content will be connected to each other. Recommend other posts affiliated with the same community but it is not in the list of recommendation.)
+
+Main problem is how to give incentive to users to keep the site being used:
+- Shall there be a Rewarding System? (Ex: Reddit Karma, Badges, Top users etc.)
+- Are we giving rewards to users or communities? (Focus is users)
+- Are there going to be restriction to community entrance? (Age restriction) 
+
+**SELF QUESTIONS**
+
+What makes a community?
+ - Contributors and organizers are main groups that are funding the group.
+ - What can get organizers be inside the community?
+
+As well as rewarding by likes and dislike and rewarding, we can connect that to recommendation system to endorse incentive. As well as them making people feel special? 
+**NEED FOR ISSUE**: Recommendation Requirements (How are we going to set recommendation system that it won't be stuck in a loophole as contents, and, it will not make newbies forgotten. We don't want rich gets richer. No snowball affect, SEMANTIC LABELLING?)
+REWARD ISSUE?
+
+Newbie:
+1- Find Community How?
+2- How to contribute to new community? Why they should feel like contributing? (Incentives)
+
+Are we going to fight against Bad Reputation to avoid system abuse? (Name for likes can state quality of the post instead of liking the post which we can create incentive more onto quality rather than attention. Ex: Qualify/Disqualify)
+
+
+Default badges and incentives, Self-customized badges?
+(Titles: Builder, Worker etc or quality based titles that people might like. How much you give likes/dislikes, how much you comment post or even create communities. How to avoid abuse?) => concluded in people/community wanting to be special and identified. Tag based badges?
+
+
 
 ## Functional Requirements
 ### System Requirements
