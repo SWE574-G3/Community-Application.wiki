@@ -56,6 +56,12 @@ Expecting Community Creators to be on Web and users to be able to post and provi
 
 W3C ACRIVITY STREAM (V2.2)
 
+MEETINGS:
+Agenda (numbered manner)
+Discussion for each
+Results (Actions or created issue)
+
+Mock Up Scenario (NEXT WEEK) = what community what content
 
 **END OF CLASS 30.09.2024**
 
