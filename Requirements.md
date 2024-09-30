@@ -24,7 +24,7 @@ What makes a community?
  - What can get organizers be inside the community?
 
 As well as rewarding by likes and dislike and rewarding, we can connect that to recommendation system to endorse incentive. As well as them making people feel special? 
-**NEED FOR ISSUE**: Recommendation Requirements (How are we going to set recommendation system that it won't be stuck in a loophole as contents, and, it will not make newbies forgotten. We don't want rich gets richer. No snowball affect, SEMANTIC LABELLING?)
+**NEED FOR ISSUE**: Recommendation Requirements (How are we going to set recommendation system that it won't be stuck in a loophole as contents, and, it will not make newbies forgotten. We don't want rich gets richer. No snowball affect, SEMANTIC LABELLING?) => TOP TAGS?
 REWARD ISSUE?
 
 Newbie:
