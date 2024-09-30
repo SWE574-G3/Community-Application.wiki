@@ -61,7 +61,7 @@ Agenda (numbered manner)
 Discussion for each
 Results (Actions or created issue)
 
-Mock Up Scenario (NEXT WEEK) = what community what content
+Mock Up Scenario (NEXT WEEK) = what community what content [Example](https://github.com/Oguzoz1/Studyhole-Community-Management/wiki/Information-Flow-Chart-for-Scenerios-for-Study-Together-Community)
 
 **END OF CLASS 30.09.2024**
 
