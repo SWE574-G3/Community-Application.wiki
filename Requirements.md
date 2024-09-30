@@ -8,6 +8,9 @@
 - What are the needs for types of users? (Moderation, community moderation, administration etc)
 - What is a user profile and what contents there should be in a user profile?
 - What is a recommendation system? What ways to recommend?
+
+30.09.2024:
+
 - Community, content(post), user recommendation?
 
 **Answer:** (based on tags? Familiar to similar activities. Such as similar communities or interacting similar posts/contents. Forcing user to choose some popular communities? Using profile to recommend communities etc. Recently popular stuff. Location based? Do not use it due to lack of quality content might not be shown to user. We don't want to have nothing if there is no history of interaction. Too strong recommendation mechanism will create a loophole. All the content will be connected to each other. Recommend other posts affiliated with the same community but it is not in the list of recommendation.)
@@ -49,6 +52,11 @@ Are we going to exclude some of the features on mobile?
 Expecting Community Creators to be on Web and users to be able to post and provide them better environment to interact.
 
 **ISSUE:** mobile application requirements. 
+**ISSUE:** Activity Stream for communities or other users.
+
+W3C ACRIVITY STREAM (V2.2)
+
+
 
 ## Functional Requirements
 ### System Requirements
