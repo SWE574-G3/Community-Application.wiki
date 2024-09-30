@@ -52,11 +52,12 @@ Are we going to exclude some of the features on mobile?
 Expecting Community Creators to be on Web and users to be able to post and provide them better environment to interact.
 
 **ISSUE:** mobile application requirements. 
-**ISSUE:** Activity Stream for communities or other users.
+**ISSUE:** Activity Stream for communities or other users. (CREATING ACTIVITY TABLE TO SAVE ACTIVITIES IN THIS TABLE AT THE TIME OF ACITON) => NOTIFICATION WILL BE RESOLVED WITH THIS.
 
 W3C ACRIVITY STREAM (V2.2)
 
 
+**END OF CLASS 30.09.2024**
 
 ## Functional Requirements
 ### System Requirements
