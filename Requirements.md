@@ -109,7 +109,7 @@ This is the Requirements Wiki-Page for the SWE574-G3 project. This page outlines
 - **SUA 6:** Updating a profile, such as changing an avatar or description.
 
 <a id="action-type"></a>
-### Action Types to be Filtered Mentioned in [Activity Requirements](#Activity-Requirements)
+### Action Types to be Filtered in Activity Feed Mentioned in [Activity Requirements](#Activity-Requirements)
 - **AT1:** Comments on posts within the community.
 - **AT2:** Likes on posts or comments.
 - **AT3:** New posts created in the community.
