@@ -1,5 +1,5 @@
 # Requirements
-
+This is the Requirements Wiki-Page for the SWE574-G3 project. This page outlines and serves as a contract for the software we will be developing. The requirements are primarily written using the EARS format. A glossary is provided at the bottom of the page to clarify the definitions of key terms
 ## Requirements Elicitation
 - Should system offer a user's page specific to each user? If so, which features should be included in user's page? (create posts, save posts from other users, keep user profile info etc.)
 - Should the system put a limit on the number of communities that can be created by a community creator?
@@ -52,4 +52,32 @@
 - **SIR11:** The system shall allow any "User" of a private community to send invitation to another "User".
 - **SIR12:** The system shall provide search mechanisms for finding communities and posts in communities.
 
+### Recommendation Requirements
+- **RR01:** The system shall have a functionality to define and display highlights, which are collection of posts based on popularity and newness.
+- **RR02:** When the system presents highlights, it shall ensure that 70% of the posts are popular and 30% are new. 
+- **RR03:** When a user completes registration, the system shall present a list of communities and interests for the user to select from.
+- **RR04:** The system shall utilize the user's selected communities and interests as input to the recommendation logic to display relevant content.
+- **RR05:** The system shall allow users to filter posts in the recommendation section by most liked, most commented, or most recent posts.
+- **RR06:** When a user creates a new community, the system shall require the user to select at least three predefined tags provided by the system.
+
+
 ## Non-Functional Requirements
+
+## Glossary
+| **Term**                | **Definition**                                                                                                                                               |
+|-------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **User**                | A registered individual on the platform who can create posts, join communities, and interact with other users. Depending on the role, they may have additional permissions. |
+| **Highlight**           | A curated collection of posts shown to users, comprising 70% popular and 30% new posts, designed to surface trending and fresh content.                       |
+| **Moderator**           | A user assigned to oversee content and interactions within a community. They can manage posts, delete inappropriate content, and remove users from the community. |
+| **Creator**             | The user who creates a community and has control over its setup, rules, and member management. They can also transfer the "Creator" role to another user.      |
+| **Administrator (Owner)** | A user with administrative control over a community or platform. They can promote/demote users, manage settings, and ensure the community runs smoothly.       |
+| **Community**           | A virtual group of users with shared interests where members post, comment, and engage in discussions. Communities can be public or private.                   |
+| **Private Community**   | A community that restricts membership access to invited or approved users, offering greater privacy and controlled engagement.                                |
+| **Public Community**    | A community open for anyone to join without approval, where posts and interactions are visible to all users.                                                  |
+| **Post Template**       | A predefined structure for posts within a community, determined by the creator, to standardize content such as text, images, and other data types.             |
+| **Tags**                | Keywords or labels associated with communities or posts that help categorize and filter content based on users' interests.                                     |
+| **Recommendation System** | A feature that suggests relevant content, communities, or posts based on user interests, interactions, and tags within the platform.                         |
+| **Roles**               | Defined levels of permissions within a community. Roles include Owner (Administrator), Creator, Moderator, and User, each with different privileges.           |
+| **Upvote/Like**         | A feature allowing users to express approval of posts or comments, with highly liked/upvoted posts being prioritized in highlights or recommendations.         |
+| **Subscription**        | A user's membership in a community, allowing them to engage with content and receive updates. Users can subscribe to multiple communities.                    |
+| **Schema**              | A structured framework defining how posts are formatted in a community, ensuring consistency in content types like text, images, and videos.                   |
