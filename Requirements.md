@@ -61,19 +61,19 @@ This is the Requirements Wiki-Page for the SWE574-G3 project. This page outlines
 - **RR06:** When a user creates a new community, the system shall require the user to select at least three predefined tags provided by the system.
 
 
-### Activity Requirements
+### Activity Feed Requirements
 <a name="Significant-User-Action"></a>
 <a name="action-type"></a>
 
-- **AR01:** The system shall log every [significant user action](#Significant-User-Action) within a community.
-- **AR02:** The system shall generate an activity feed for each community.
-- **AR03:** The system shall allow registered users of a community to view the activity feed.
-- **AR04:** The activity feed shall be visible only to registered users of that specific community to maintain privacy.
-- **AR05:** The system shall provide a timeline view for the activity feed, displaying the most recent actions at the top.
-- **AR06:** The system shall allow users to filter the activity feed by  [action type](#action-type).
-- **AR07:** The system shall allow community moderators to remove specific activities from the feed if they are deemed inappropriate.
-- **AR08:** The system shall store historical activity logs for reference, allowing users to browse past activities.
-- **AR10:** The system shall highlight activities by community moderators or owners to make them more visible in the feed.
+- **AFR01:** The system shall log every [significant user action](#Significant-User-Action) within a community.
+- **AFR02:** The system shall generate an activity feed for each community.
+- **AFR03:** The system shall allow registered users of a community to view the activity feed.
+- **AFR04:** The activity feed shall be visible only to registered users of that specific community to maintain privacy.
+- **AFR05:** The system shall provide a timeline view for the activity feed, displaying the most recent actions at the top.
+- **AFR06:** The system shall allow users to filter the activity feed by  [action type](#action-type).
+- **AFR07:** The system shall allow community moderators to remove specific activities from the feed if they are deemed inappropriate.
+- **AFR08:** The system shall store historical activity logs for reference, allowing users to browse past activities.
+- **AFR10:** The system shall highlight activities by community moderators or owners to make them more visible in the feed.
 
 
 ## Non-Functional Requirements
@@ -100,7 +100,7 @@ This is the Requirements Wiki-Page for the SWE574-G3 project. This page outlines
 
 
 <a id="Significant-User-Action"></a>
-### Significant User Actions Mentioned in [Activity Requirements](#Activity-Requirements)
+### Significant User Actions Mentioned in [Activity Feed Requirements](#Activity-Feed-Requirements)
 - **SUA 1:** Creating a new post within the community.
 - **SUA 2:** Commenting on an existing post.
 - **SUA 3:** Liking a post or a comment.
@@ -109,7 +109,7 @@ This is the Requirements Wiki-Page for the SWE574-G3 project. This page outlines
 - **SUA 6:** Updating a profile, such as changing an avatar or description.
 
 <a id="action-type"></a>
-### Action Types to be Filtered in Activity Feed Mentioned in [Activity Requirements](#Activity-Requirements)
+### Action Types to be Filtered in Activity Feed Mentioned in [Activity Feed Requirements](#Activity-Feed-Requirements)
 - **AT1:** Comments on posts within the community.
 - **AT2:** Likes on posts or comments.
 - **AT3:** New posts created in the community.
