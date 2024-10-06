@@ -1,5 +1,3 @@
-# Requirements
-
 ### Table of Contents
 - [Requirements](#requirements)
   - [Requirements Elicitation](#requirements-elicitation)
