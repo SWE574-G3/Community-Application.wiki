@@ -1,6 +1,6 @@
 # Requirements
-# Table of Contents
 
+## Table of Contents
 - [Requirements](#requirements)
   - [Requirements Elicitation](#requirements-elicitation)
   - [Functional Requirements](#functional-requirements)
