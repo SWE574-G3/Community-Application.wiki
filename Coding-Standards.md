@@ -21,7 +21,7 @@ Setting Up ESLint
 
 By following these coding standards, we aim to make the code more readable, maintainable, and consistent across all team members.
 
-# Commit Message Guidelines
+## Commit Message Guidelines
 
 Each commit message should include:
 
