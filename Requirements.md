@@ -71,10 +71,8 @@ This is the Requirements Wiki-Page for the SWE574-G3 project. This page outlines
 - **AFR04:** The activity feed shall be visible only to registered users of that specific community to maintain privacy.
 - **AFR05:** The system shall provide a timeline view for the activity feed, displaying the most recent actions at the top.
 - **AFR06:** The system shall allow users to filter the activity feed by  [action type](#action-type).
-- **AFR07:** The system shall allow community moderators to remove specific activities from the feed if they are deemed inappropriate.
-- **AFR08:** The system shall store historical activity logs for reference, allowing users to browse past activities.
-- **AFR10:** The system shall highlight activities by community moderators or owners to make them more visible in the feed.
-
+- **AFR07:** The system shall store historical activity logs for reference, allowing users to browse past activities.
+- **AFR08:** The system shall highlight activities by community moderators or owners to make them more visible in the feed.
 
 ## Non-Functional Requirements
 
