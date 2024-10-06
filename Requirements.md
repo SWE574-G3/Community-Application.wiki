@@ -1,4 +1,18 @@
 # Requirements
+# Table of Contents
+
+- [Requirements](#requirements)
+  - [Requirements Elicitation](#requirements-elicitation)
+  - [Functional Requirements](#functional-requirements)
+    - [System Requirements](#system-requirements)
+    - [User Requirements](#user-requirements)
+    - [Community Requirements](#community-requirements)
+    - [Security and Integration](#security-and-integration)
+    - [Recommendation Requirements](#recommendation-requirements)
+    - [Activity Feed Requirements](#activity-feed-requirements)
+- [Non-Functional Requirements](#non-functional-requirements)
+- [Glossary](#glossary)
+
 This is the Requirements Wiki-Page for the SWE574-G3 project. This page outlines and serves as a contract for the software we will be developing. The requirements are primarily written using the [EARS](https://alistairmavin.com/ears/) format. A [glossary](https://github.com/SWE574-G3/SWE-574-G3/wiki/Requirements#glossary) is provided at the bottom of the page to clarify the definitions of key terms
 ## Requirements Elicitation
 - Should system offer a user's page specific to each user? If so, which features should be included in user's page? (create posts, save posts from other users, keep user profile info etc.)
