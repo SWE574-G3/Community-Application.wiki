@@ -61,6 +61,31 @@ This is the Requirements Wiki-Page for the SWE574-G3 project. This page outlines
 - **RR06:** When a user creates a new community, the system shall require the user to select at least three predefined tags provided by the system.
 
 
+### Activity Requirements
+<a name="Significant-User-Action"></a>
+- **AR01:** The system shall log every [significant user action](#Significant-User-Action) within a community, such as creating a post, commenting, liking, sharing, or joining a community.
+
+- **AR02:** The system shall generate an activity feed for each community, displaying actions performed by users within that community.
+- **AR03:** Registered users of a community shall be able to view the activity feed, which includes actions such as:
+  - **AR03.1:** When a user likes a post or comment, it shall be recorded in the community's activity feed.
+  - **AR03.2:** When a user shares a post within the community or externally, it shall be reflected in the community's activity feed.
+  - **AR03.3:** When a user comments on a post, the comment action shall appear in the community's activity feed.
+  - **AR03.4:** When a new user joins the community, this action shall be recorded in the activity feed.
+  - **AR03.5:** When a user creates a new post or starts a discussion, it shall be displayed in the community's activity feed.
+  - **AR03.6:** When a user updates their profile (e.g., changes avatar or description), this change shall be visible in the community's activity feed if the user is part of that community.
+- **AR04:** The activity feed shall be visible only to registered users of that specific community to maintain privacy.
+- **AR05:** The system shall provide a timeline view for the activity feed, displaying the most recent actions at the top.
+- **AR06:** The system shall allow users to filter the activity feed by action type (e.g., view only comments, likes, or new posts).
+- **AR07:** The system shall allow community moderators to remove specific activities from the feed if they are deemed inappropriate.
+- **AR08:** The system shall store historical activity logs for reference, allowing users to browse past activities.
+- **AR09:** The system shall notify users when an action in which they are involved (e.g., someone commented on their post) is recorded in the community activity feed.
+- **AR10:** The system shall highlight activities by community moderators or owners to make them more visible in the feed.
+- **AR11:** The system shall allow users to react (e.g., like, emoji responses) to activities in the feed to increase engagement.
+
+
+
+
+
 ## Non-Functional Requirements
 
 ## Glossary
@@ -81,3 +106,9 @@ This is the Requirements Wiki-Page for the SWE574-G3 project. This page outlines
 | **Upvote/Like**         | A feature allowing users to express approval of posts or comments, with highly liked/upvoted posts being prioritized in highlights or recommendations.         |
 | **Subscription**        | A user's membership in a community, allowing them to engage with content and receive updates. Users can subscribe to multiple communities.                    |
 | **Schema**              | A structured framework defining how posts are formatted in a community, ensuring consistency in content types like text, images, and videos.                   |
+
+
+
+
+
+<a id="Significant-User-Action"></a>
