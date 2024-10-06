@@ -1,5 +1,5 @@
 # Requirements
-This is the Requirements Wiki-Page for the SWE574-G3 project. This page outlines and serves as a contract for the software we will be developing. The requirements are primarily written using the EARS format. A glossary is provided at the bottom of the page to clarify the definitions of key terms
+This is the Requirements Wiki-Page for the SWE574-G3 project. This page outlines and serves as a contract for the software we will be developing. The requirements are primarily written using the [EARS](https://alistairmavin.com/ears/) format. A [glossary](https://github.com/SWE574-G3/SWE-574-G3/wiki/Requirements#glossary) is provided at the bottom of the page to clarify the definitions of key terms
 ## Requirements Elicitation
 - Should system offer a user's page specific to each user? If so, which features should be included in user's page? (create posts, save posts from other users, keep user profile info etc.)
 - Should the system put a limit on the number of communities that can be created by a community creator?
