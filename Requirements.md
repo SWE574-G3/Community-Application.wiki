@@ -115,7 +115,7 @@ This is the Requirements Wiki-Page for the SWE574-G3 project. This page outlines
 
 
 <a id="Significant-User-Action"></a>
-###Significant User Actions Mentioned in [Activity Requiremetns](#Activity-Requirements)
+### Significant User Actions Mentioned in [Activity Requiremetns](#Activity-Requirements)
 - **SUA 1:** Creating a new post within the community.
 - **SUA 2:** Commenting on an existing post.
 - **SUA 3:** Liking a post or a comment.
