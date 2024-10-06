@@ -63,9 +63,10 @@ This is the Requirements Wiki-Page for the SWE574-G3 project. This page outlines
 
 ### Activity Requirements
 <a name="Significant-User-Action"></a>
-- **AR01:** The system shall log every [significant user action](#Significant-User-Action) within a community, such as creating a post, commenting, liking, sharing, or joining a community.
-
+- **AR01:** The system shall log every [significant user action](#Significant-User-Action) within a community.
 - **AR02:** The system shall generate an activity feed for each community, displaying actions performed by users within that community.
+
+
 - **AR03:** Registered users of a community shall be able to view the activity feed, which includes actions such as:
   - **AR03.1:** When a user likes a post or comment, it shall be recorded in the community's activity feed.
   - **AR03.2:** When a user shares a post within the community or externally, it shall be reflected in the community's activity feed.
@@ -73,6 +74,10 @@ This is the Requirements Wiki-Page for the SWE574-G3 project. This page outlines
   - **AR03.4:** When a new user joins the community, this action shall be recorded in the activity feed.
   - **AR03.5:** When a user creates a new post or starts a discussion, it shall be displayed in the community's activity feed.
   - **AR03.6:** When a user updates their profile (e.g., changes avatar or description), this change shall be visible in the community's activity feed if the user is part of that community.
+
+
+
+
 - **AR04:** The activity feed shall be visible only to registered users of that specific community to maintain privacy.
 - **AR05:** The system shall provide a timeline view for the activity feed, displaying the most recent actions at the top.
 - **AR06:** The system shall allow users to filter the activity feed by action type (e.g., view only comments, likes, or new posts).
@@ -109,6 +114,11 @@ This is the Requirements Wiki-Page for the SWE574-G3 project. This page outlines
 
 
 
-
-
 <a id="Significant-User-Action"></a>
+###Significant User Actions [Return to Activity Requiremetns](#Activity Requirements)
+- **SUA 1:** Creating a new post within the community.
+- **SUA 2:** Commenting on an existing post.
+- **SUA 3:** Liking a post or a comment.
+- **SUA 4:** Sharing a post either within the community or externally.
+- **SUA 5:** Joining the community as a new member.
+- **SUA 6:** Updating a profile, such as changing an avatar or description.
