@@ -20,3 +20,22 @@ Setting Up ESLint
 * Follow the instructions in the [link](https://www.jetbrains.com/help/webstorm/eslint.html)
 
 By following these coding standards, we aim to make the code more readable, maintainable, and consistent across all team members.
+
+# Commit Message Guidelines
+
+Each commit message should include:
+
+1. **Title**: A brief, descriptive summary of the code change.
+   - Keep it short and written in an imperative style, such as “add,” “fix,” or “update.”
+   - Always start with the **issue number** (e.g., `#12`).
+
+2. **Description** (optional): Adds more context when necessary, detailing what changes were made and why.
+
+### Additional Guidelines
+- **Be concise**: Keep messages short and to the point, avoiding unnecessary details.
+- **Make frequent commits**: Each commit should reflect a single change or update rather than bundling multiple changes together.
+
+### Example
+```
+#12 add authentication module
+```
