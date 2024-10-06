@@ -63,32 +63,17 @@ This is the Requirements Wiki-Page for the SWE574-G3 project. This page outlines
 
 ### Activity Requirements
 <a name="Significant-User-Action"></a>
+<a name="action-type"></a>
+
 - **AR01:** The system shall log every [significant user action](#Significant-User-Action) within a community.
-- **AR02:** The system shall generate an activity feed for each community, displaying actions performed by users within that community.
-
-
-- **AR03:** Registered users of a community shall be able to view the activity feed, which includes actions such as:
-  - **AR03.1:** When a user likes a post or comment, it shall be recorded in the community's activity feed.
-  - **AR03.2:** When a user shares a post within the community or externally, it shall be reflected in the community's activity feed.
-  - **AR03.3:** When a user comments on a post, the comment action shall appear in the community's activity feed.
-  - **AR03.4:** When a new user joins the community, this action shall be recorded in the activity feed.
-  - **AR03.5:** When a user creates a new post or starts a discussion, it shall be displayed in the community's activity feed.
-  - **AR03.6:** When a user updates their profile (e.g., changes avatar or description), this change shall be visible in the community's activity feed if the user is part of that community.
-
-
-
-
+- **AR02:** The system shall generate an activity feed for each community.
+- **AR03:** The system shall allow registered users of a community to view the activity feed.
 - **AR04:** The activity feed shall be visible only to registered users of that specific community to maintain privacy.
 - **AR05:** The system shall provide a timeline view for the activity feed, displaying the most recent actions at the top.
-- **AR06:** The system shall allow users to filter the activity feed by action type (e.g., view only comments, likes, or new posts).
+- **AR06:** The system shall allow users to filter the activity feed by  [action type](#action-type).
 - **AR07:** The system shall allow community moderators to remove specific activities from the feed if they are deemed inappropriate.
 - **AR08:** The system shall store historical activity logs for reference, allowing users to browse past activities.
-- **AR09:** The system shall notify users when an action in which they are involved (e.g., someone commented on their post) is recorded in the community activity feed.
 - **AR10:** The system shall highlight activities by community moderators or owners to make them more visible in the feed.
-- **AR11:** The system shall allow users to react (e.g., like, emoji responses) to activities in the feed to increase engagement.
-
-
-
 
 
 ## Non-Functional Requirements
@@ -115,10 +100,18 @@ This is the Requirements Wiki-Page for the SWE574-G3 project. This page outlines
 
 
 <a id="Significant-User-Action"></a>
-### Significant User Actions Mentioned in [Activity Requiremetns](#Activity-Requirements)
+### Significant User Actions Mentioned in [Activity Requirements](#Activity-Requirements)
 - **SUA 1:** Creating a new post within the community.
 - **SUA 2:** Commenting on an existing post.
 - **SUA 3:** Liking a post or a comment.
 - **SUA 4:** Sharing a post either within the community or externally.
 - **SUA 5:** Joining the community as a new member.
 - **SUA 6:** Updating a profile, such as changing an avatar or description.
+
+<a id="action-type"></a>
+### Action Types to be Filtered Mentioned in [Activity Requirements](#Activity-Requirements)
+- **AT1:** Comments on posts within the community.
+- **AT2:** Likes on posts or comments.
+- **AT3:** New posts created in the community.
+- **AT4:** Shares of posts (both within and outside the community).
+- **AT5:** Users joining the community.
