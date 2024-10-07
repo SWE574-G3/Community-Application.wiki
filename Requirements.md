@@ -129,4 +129,4 @@ This is the Requirements Wiki-Page for the SWE574-G3 project. This page outlines
 - **MR1:** The mobile version shall have a responsive, mobile-friendly layout that fits a range of screen sizes (from smartphones to tablets).
 - **MR2:** The mobile version shall exclude activity page.
 - **MR3:** The mobile version side menu.
-- **MR4:** The mobile version shall include remainin web application's requirement.
+- **MR4:** The mobile version shall include remaining web application's requirement.
