@@ -124,3 +124,9 @@ This is the Requirements Wiki-Page for the SWE574-G3 project. This page outlines
 - **AT3:** New posts created in the community.
 - **AT4:** Shares of posts (both within and outside the community).
 - **AT5:** Users joining the community.
+
+## Mobile Requirements
+- **MR1:** The mobile version shall have a responsive, mobile-friendly layout that fits a range of screen sizes (from smartphones to tablets).
+- **MR2:** The mobile version shall exclude activity page.
+- **MR3:** The mobile version side menu.
+- **MR4:** The mobile version shall include remaining each web application's requirement.
