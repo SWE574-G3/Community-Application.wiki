@@ -85,6 +85,11 @@ This is the Requirements Wiki-Page for the SWE574-G3 project. This page outlines
 - **AFR07:** The system shall store historical activity logs for reference, allowing users to browse past activities.
 - **AFR08:** The system shall highlight activities by community moderators or owners to make them more visible in the feed.
 
+## Mobile Requirements
+- **MR1:** The mobile version shall have a responsive, mobile-friendly layout that fits a range of screen sizes (from smartphones to tablets).
+- **MR2:** The mobile version side menu.
+- **MR3:** The mobile version shall include remaining web application's requirement.
+
 ## Non-Functional Requirements
 
 ## Glossary
@@ -125,7 +130,3 @@ This is the Requirements Wiki-Page for the SWE574-G3 project. This page outlines
 - **AT4:** Shares of posts (both within and outside the community).
 - **AT5:** Users joining the community.
 
-## Mobile Requirements
-- **MR1:** The mobile version shall have a responsive, mobile-friendly layout that fits a range of screen sizes (from smartphones to tablets).
-- **MR2:** The mobile version side menu.
-- **MR3:** The mobile version shall include remaining web application's requirement.
