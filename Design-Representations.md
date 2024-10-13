@@ -1,2 +1,2 @@
 # Entity Relation Diagram
-![Communitter ER Diagram](https://drive.google.com/file/d/1NfGV14qFXc1VY5x1IxANN5y2FoLAqHuh/view?usp=sharing)
+![communitter-er](https://github.com/user-attachments/assets/5b75e5de-f918-4df2-a4fb-6408909e847e)
