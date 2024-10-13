@@ -126,7 +126,7 @@ Herkes local development environment kurup ve pushlayıp ayağa kaldırsın. En 
 1. Database design for new features
 2. Defining the scope of the recommendation system
 3. WikiData integration
-## Discussion
+### Discussion
 
 **1** - WikiData Integration
 - We discussed how WikiData can be utilized within the application to identify user interests through labels. The goal is to integrate WikiData to gather relevant labels and store them for use in the application. After integrating WikiData, we reviewed how to store this data in the database and outlined the relationships between WikiData-derived labels and other entities.
@@ -138,6 +138,6 @@ Herkes local development environment kurup ve pushlayıp ayağa kaldırsın. En 
 - We defined the scope of the recommendation system to primarily focus on aligning content with user interests. While building the database, we will make WikiData requests to automatically label relevant data and store these labels in the database. This will support a recommendation feature that suggests content to users based on their interests.
 - For posts, we discussed embedding labels within post templates instead of manually adding them, to streamline content alignment with user preferences. Upon entering the community page, users will initially see posts displayed in chronological order. Through a dropdown menu, users can filter content by "Most Popular" or "My Interests" (names still under discussion) to view posts aligned with their interests or popular content in the community.
 
-## Actions
+### Actions
 - **Yunus Emre**: Prepare ER diagrams for the recommendation system based on the database structure and content filtering criteria discussed. **Deadline**: 16.10.2024
 
