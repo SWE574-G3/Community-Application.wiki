@@ -118,15 +118,13 @@ This is the Requirements Wiki-Page for the SWE574-G3 project. This page outlines
 - **SUA 1:** Creating a new post within the community.
 - **SUA 2:** Commenting on an existing post.
 - **SUA 3:** Liking a post or a comment.
-- **SUA 4:** Sharing a post either within the community or externally.
-- **SUA 5:** Joining the community as a new member.
-- **SUA 6:** Updating a profile, such as changing an avatar or description.
+- **SUA 4:** Joining the community as a new member.
+- **SUA 5:** Updating a profile, such as changing an avatar or description.
 
 <a id="action-type"></a>
 ### Action Types to be Filtered in Activity Feed Mentioned in [Activity Feed Requirements](#Activity-Feed-Requirements)
 - **AT1:** Comments on posts within the community.
 - **AT2:** Likes on posts or comments.
 - **AT3:** New posts created in the community.
-- **AT4:** Shares of posts (both within and outside the community).
-- **AT5:** Users joining the community.
+- **AT4:** Users joining the community.
 
