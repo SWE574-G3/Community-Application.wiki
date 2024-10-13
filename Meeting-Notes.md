@@ -139,5 +139,5 @@ Herkes local development environment kurup ve pushlayıp ayağa kaldırsın. En 
 - For posts, we discussed embedding labels within post templates instead of manually adding them, to streamline content alignment with user preferences. Upon entering the community page, users will initially see posts displayed in chronological order. Through a dropdown menu, users can filter content by "Most Popular" or "My Interests" (names still under discussion) to view posts aligned with their interests or popular content in the community.
 
 ## Actions
-- **Yunus Emre**: Prepare ER diagrams for the recommendation system based on the database structure and content filtering criteria discussed.
+- **Yunus Emre**: Prepare ER diagrams for the recommendation system based on the database structure and content filtering criteria discussed. **Deadline**: 16.10.2024
 
