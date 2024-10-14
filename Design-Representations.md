@@ -7,3 +7,28 @@
 
 # Use Case Diagram for Recommendation System
 ![usecaseRecommendation](https://github.com/user-attachments/assets/0aa877e7-5db9-4adf-9b99-7a8ab57d0b90)
+
+# Software Design for Recommendation Engine, Class and Sequence Diagrams
+
+## Design Philosophy
+
+This part of the design covers the proposed approach to implement a recommendation engine for the application. In order to achieve such goal, application needs certain semantic labelling activities to collect and match user interests. With this in mind, design is splitted into two parts;
+- Interest Management (Collecting and/or removing user interests and community labels)
+- Recommendation Engine (Matching collected interests with other labels/interests)
+
+### Interest Management
+
+Collection of interests or labels can be achieved at two particular states for both users and communities. For ease of explanation, users and communities will be referred as "entities" from this point on. These two states are "at the creation of entity" and "after entity is created". On the front-end of the application, users will be allowed to add labels/interests to at the entity creation. In addition, such "tags" can also be added and removed after entity is created. 
+Achieving consistency for labels is not a trivial task since there needs to be a vast library for them with certain ids. Creating such a library is possible during the lifecycle of the application, yet not very feasible. For this reason, Wikidata will be utilized for semantic labelling. Wikidata contains unique codes for each potential item and provides a "parent-subclass" system to relate items that have shares certain characteristics, allowing the application to provide users a wider range of recommendations.
+One particular constraint applied to the design is that, in order to achieve consistency, users will not be able to create "free-text" labels/interests for entities. They will use the free-text to search for relevant items in the Wikidata library and add the items found. Utilizing such approach, application will be able to collect and store interests/labels in a consistent way, leveraging the unique codes provided by Wikidata API.
+
+### Recommendation Engine
+
+Considering the "Interest Management" section, it is assumed that the application already has a functioning way to collect and store the semantic labels. At this point, only requirement left is to match the semantic labels to provide recommendations to the user. As already hinted, application will store the interests for users and labels for communities in the database, which are retrieved as explained in "Interest Management" section. Thus, for each user, recommendation engine in the backed will be able query user interests first, and then query for those interests among the communities using the unique codes to find the matching ones. Importance of Wikidata unique codes are revealed at this step, interests for users and labels for communities needs to be the same in order to match. It would not be easy if application used free-text instead of Wikidata unique codes.
+To carry this flow one step further, application aims to widen the range of recommendations presented to a user, implementing a way to "guess" the user interests that are not explicitly defined by the users. Thus, it is considered to utilize "parent-subclass" tree of the Wikidata API. It is possible to obtain the parent classes of the interests provided by the user. Content that matches the unique codes of parent classes can also be added to the list of recommendations. However, there is a risk of overachieving here, as the subclass tree might be very deep. For this reason, it is decided to keep the lookup level to only one (1) level.
+
+### Diagrams
+![Recommendation_Engine_Class_Diagrams](https://github.com/user-attachments/assets/8da92636-65f6-4540-832a-d2ac4ee65de5)
+![Recommendation_Engine_Sequence_Diagrams](https://github.com/user-attachments/assets/9a0b9e81-18aa-41dd-b1d6-8f78204f4abd)
+
+
