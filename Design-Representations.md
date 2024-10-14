@@ -28,7 +28,11 @@ Considering the "Interest Management" section, it is assumed that the applicatio
 To carry this flow one step further, application aims to widen the range of recommendations presented to a user, implementing a way to "guess" the user interests that are not explicitly defined by the users. Thus, it is considered to utilize "parent-subclass" tree of the Wikidata API. It is possible to obtain the parent classes of the interests provided by the user. Content that matches the unique codes of parent classes can also be added to the list of recommendations. However, there is a risk of overachieving here, as the subclass tree might be very deep. For this reason, it is decided to keep the lookup level to only one (1) level.
 
 ### Diagrams
+
+Class Diagrams:
 ![Recommendation_Engine_Class_Diagrams](https://github.com/user-attachments/assets/8da92636-65f6-4540-832a-d2ac4ee65de5)
+
+Sequence Diagrams:
 ![Recommendation_Engine_Sequence_Diagrams](https://github.com/user-attachments/assets/9a0b9e81-18aa-41dd-b1d6-8f78204f4abd)
 
 
