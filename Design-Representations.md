@@ -1,7 +1,6 @@
 # Entity Relation Diagram
 
-![communitter-er](https://github.com/user-attachments/assets/e708d92d-4a4d-40d4-9293-12d022386625)
-
+![communitter-er](https://github.com/user-attachments/assets/a87874be-a8f6-4e68-913e-16ab0b365d5e)
 
 # Use Case Diagram for Activity Feed System
 ![usecase_activity](https://github.com/user-attachments/assets/0f0131ec-b643-4168-9065-8ea4aeb4c50b)
