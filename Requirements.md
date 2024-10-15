@@ -40,6 +40,9 @@ This is the Requirements Wiki-Page for the SWE574-G3 project. This page outlines
 - **UR03:** User shall be able to create/update/delete all identity information(avatar, description, username, email, password) on the profile page.
 - **UR04:** User shall be able to see a list of communities subscribed and owned. 
 - **UR06:** User shall be able to comment on all communities except private ones. 
+- **UR07:** User shall be able to list invitations which are sent to them.
+- **UR08:** User shall be able to accept an invitation which is sent to them.
+- **UR09:** User shall be able to reject an invitation which is sent to them. 
 
 ### Community Requirements
 - **CR01:** The system shall allow users to create communities by defining community name, post templates and description.
@@ -48,6 +51,12 @@ This is the Requirements Wiki-Page for the SWE574-G3 project. This page outlines
 - **CR04:** The system shall provide predefined data types for each data field value; such as geolocation, date, text, image, audio, video.
 - **CR05:** The system shall have mechanisms to create, update and delete schemas after a community has been created.
 - **CR06:** The system shall enforce users to choose a post template specifically created for the community they interact with before making a post.
+- **CR07:** Where a community is private, the system shall allow community owners to send a new invitation to users.
+- **CR08:** The system shall allow community owners to list invitations which are sent.
+- **CR09:** The system shall allow community owners to cancel an invitation which is sent.
+- **CR10:** Where a community is private, the system shall allow community moderators to send a new invitation to users.
+- **CR11:** The system shall allow community moderators to list invitations which are sent.
+- **CR12:** The system shall allow community moderators to cancel an invitation which is sent.
 
 ### Security and Integration
 - **SIR01:** The system shall allow a "User" to view other "User"s' avatar, description and community subscriptions on their profile page.
