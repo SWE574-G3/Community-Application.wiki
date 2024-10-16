@@ -40,9 +40,9 @@ Each commit message should include:
 #12 add authentication module
 ```
 
-# Branch Naming Convention and Pull Request Standards
+## Branch Naming Convention and Pull Request Standards
 
-## Branch Creation Rules
+### Branch Creation Rules
 
 Branches will be created based on issues with the following naming conventions:
 
@@ -56,12 +56,12 @@ Branches will be created based on issues with the following naming conventions:
    `hotfix/{issue-number}/{short-description}`  
    *Description should also be concise and clear.*
 
-### Base Branch
+#### Base Branch
 All branches must be created from the `dev` branch. The `main` branch serves as the production environment, and releases will be made through this branch.
 
 ---
 
-## Pull Request Guidelines
+### Pull Request Guidelines
 
 When an issue is completed, follow these steps to create a pull request:
 
