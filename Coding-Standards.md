@@ -39,3 +39,55 @@ Each commit message should include:
 ```
 #12 add authentication module
 ```
+
+# Branch Naming Convention and Pull Request Standards
+
+## Branch Creation Rules
+
+Branches will be created based on issues with the following naming conventions:
+
+1. **Feature Branches**  
+   For new features, use the format:  
+   `feature/{issue-number}/{short-description}`  
+   *Description should be concise and clear.*
+
+2. **Bugfix Branches**  
+   For bug fixes, use the format:  
+   `hotfix/{issue-number}/{short-description}`  
+   *Description should also be concise and clear.*
+
+### Base Branch
+All branches must be created from the `dev` branch. The `main` branch serves as the production environment, and releases will be made through this branch.
+
+---
+
+## Pull Request Guidelines
+
+When an issue is completed, follow these steps to create a pull request:
+
+1. **Pull Request Title**  
+   The title must include the issue number and a brief description of the changes.  
+   **Example:**  
+   `Issue 12: Created post comment functionality`
+
+2. **Pull Request Description**  
+   Provide a summary of the changes made in the branch.  
+   **Example:**  
+   *Created a database table for the comment entity, implemented validation, and updated the API.*
+
+3. **Assignee and Reviewers**  
+   The person responsible for the branch should assign themselves as the assignee and include all team members as reviewers.
+
+4. **Target Branch**  
+   Pull requests for issue branches should **always** be opened against the `dev` branch.
+
+5. **Review Process**  
+   After receiving approval from at least one reviewer, the branch can be merged into `dev`. 
+
+6. **Conflict Resolution**  
+   If there are conflicts in the pull request, the branch owner is responsible for resolving them before merging into `dev`.
+
+7. **Release Process**  
+   Once `dev` is stabilized, it will be merged into `main` for releases.
+
+---
