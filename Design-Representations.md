@@ -30,12 +30,16 @@ One particular constraint applied to the design is that, in order to achieve con
 Considering the "Interest Management" section, it is assumed that the application already has a functioning way to collect and store the semantic labels. At this point, only requirement left is to match the semantic labels to provide recommendations to the user. As already hinted, application will store the interests for users and labels for communities in the database, which are retrieved as explained in "Interest Management" section. Thus, for each user, recommendation engine in the backed will be able query user interests first, and then query for those interests among the communities using the unique codes to find the matching ones. Importance of Wikidata unique codes are revealed at this step, interests for users and labels for communities needs to be the same in order to match. It would not be easy if application used free-text instead of Wikidata unique codes.
 To carry this flow one step further, application aims to widen the range of recommendations presented to a user, implementing a way to "guess" the user interests that are not explicitly defined by the users. Thus, it is considered to utilize "parent-subclass" tree of the Wikidata API. It is possible to obtain the parent classes of the interests provided by the user. Content that matches the unique codes of parent classes can also be added to the list of recommendations. However, there is a risk of overachieving here, as the subclass tree might be very deep. For this reason, it is decided to keep the lookup level to only one (1) level.
 
+
 ### Diagrams
 
+Post recommendation sequence diagrams are not included as they are expected to have the identical or very similar workflow to the community recommendation steps. 
+
 Class Diagrams:
-![Recommendation_Engine_Class_Diagrams](https://github.com/user-attachments/assets/8da92636-65f6-4540-832a-d2ac4ee65de5)
+
+![class_diagrams](https://github.com/user-attachments/assets/b4c43ea8-5da0-4ba8-9098-2d62f97d9998)
 
 Sequence Diagrams:
-![Recommendation_Engine_Sequence_Diagrams](https://github.com/user-attachments/assets/9a0b9e81-18aa-41dd-b1d6-8f78204f4abd)
 
+![sequence_diagrams](https://github.com/user-attachments/assets/17811075-49d7-475a-b7da-4fc2e726586d)
 
