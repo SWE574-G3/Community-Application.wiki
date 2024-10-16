@@ -4,6 +4,8 @@
 
 # Use Case Diagram for Activity Feed System
 This use case diagram illustrates the main actions available in an activity feed system for a community application. In this system, users can interact with the community by joining, posting content, commenting on posts, liking posts, and updating their profiles. These actions reflect the core engagement features, allowing users to participate actively and personalize their presence in the community. Additionally, users can view the activity feed to keep track of recent interactions and filter the feed to show specific activities based on their preferences, enhancing the user experience by making the feed more relevant.
+
+
 ![usecase_activity](https://github.com/user-attachments/assets/0f0131ec-b643-4168-9065-8ea4aeb4c50b)
 
 # Use Case Diagram for Recommendation System
