@@ -11,24 +11,20 @@ This use case diagram illustrates the main actions available in an activity feed
 # Use Case Diagram for Recommendation System
 ![usecaseRecommendation](https://github.com/user-attachments/assets/0aa877e7-5db9-4adf-9b99-7a8ab57d0b90)
 
-# [Class Diagram For Activity Feed](![Class Diagram drawio](https://github.com/user-attachments/assets/b200facd-84cc-4607-a1d3-6c6460880212))
+# Class Diagram For Activity Feed
+(![Class-Diagram-Activity-Feed](https://github.com/user-attachments/assets/b200facd-84cc-4607-a1d3-6c6460880212))
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+# Sequence Diagrams of Logged Activities for Activity Feed
+## Comment Logging 
+![image](https://github.com/user-attachments/assets/e47f4256-db6e-435e-8c63-b48912cb0a79)
+## User Joining a Community
+![image](https://github.com/user-attachments/assets/4580369d-2072-473b-8018-01b85b8fb615)
+## Moderator/Admin Pins a Post
+![image](https://github.com/user-attachments/assets/fc45119b-a926-4875-81be-8cabf9ceef6c)
+## User Views Activity Feed
+![image](https://github.com/user-attachments/assets/d2fd0b5c-8dba-48fe-91d8-af732811e0a0)
+## User Edits Posts 
+![image](https://github.com/user-attachments/assets/41764844-0001-44ca-830e-0697d1e0dfda)
 
 # Software Design for Recommendation Engine, Class and Sequence Diagrams
 
