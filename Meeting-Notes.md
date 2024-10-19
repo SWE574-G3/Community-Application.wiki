@@ -141,3 +141,46 @@ Herkes local development environment kurup ve pushlayıp ayağa kaldırsın. En 
 ### Actions:
 - **Yunus Emre**: Prepare ER diagrams for the recommendation system based on the database structure and content filtering criteria discussed. **Deadline**: 16.10.2024
 
+## Meeting 4
+
+## Meeting 5:
+- **Date**: 19.10.2024, 14:00
+- **Place of Meeting**: Google Meetings
+- **Participants**: Full-Team
+
+### Meeting Agenda:
+1. Identification of missing features based on requirements
+2. Adapting mobile UI from WEB-UI
+3. Reviewing and updating the existing project architecture
+4. Updating ER diagram
+5. Design document review and back-end design decisions
+6. Planning project presentation and task segregation
+7. Bugfix decisions
+
+### Discussion:
+
+**1** - Identification of Missing Features
+- We reviewed the current project requirements and identified missing features. Each missing feature was discussed in detail.
+
+**2** - Adapting Mobile UI from WEB-UI
+- We discussed the process of adapting the mobile interface from the web version. The design will prioritize user-friendly navigation and consistent styling with the existing web UI. We also reviewed the importance of maintaining responsiveness and considered platform-specific features that could enhance the mobile experience.
+
+**3** - Project Architecture Review
+- The team revisited the existing project architecture, debating whether it is feasible to make any significant changes at this point. After brainstorming, it was agreed that the current architecture is generally sound but may require minor adjustments for scalability and performance.
+
+**4** - ER Diagram Update
+- We reviewed the current ER diagram and made updates based on the discussed changes, particularly focusing on the recommendation system and the integration of new features. The diagram was refined to better represent the relationships between the newly introduced entities.
+
+**5** - Back-End Design Decisions
+- Design documents were reviewed, and the team discussed back-end design decisions. How the new features will be implemented and affect the existing architecture is discussed. 
+
+**6** - Project Presentation Preparation
+- We discussed the upcoming project presentation, dividing tasks among the team members. Each participant will present their respective part of the project. 
+
+**7** - Bugfix Decisions
+- The team reviewed existing bugs and made decisions on which ones should be prioritized for fixing. 
+
+### Actions:
+- **Yunus Emre**: Update the ER diagram based on new features and changes discussed. **Deadline**: 23.10.2024
+- **Team**: Open individual issues for the identified missing features.
+- **Team**: Each member will prepare and practice their section for the project presentation.
