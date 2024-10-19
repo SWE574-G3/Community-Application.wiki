@@ -12,7 +12,7 @@ This use case diagram illustrates the main actions available in an activity feed
 ![usecaseRecommendation](https://github.com/user-attachments/assets/0aa877e7-5db9-4adf-9b99-7a8ab57d0b90)
 
 # Class Diagram For Activity Feed
-(![Class-Diagram-Activity-Feed](https://github.com/user-attachments/assets/b200facd-84cc-4607-a1d3-6c6460880212))
+![Class-Diagram-Activity-Feed](https://github.com/user-attachments/assets/b200facd-84cc-4607-a1d3-6c6460880212)
 
 # Sequence Diagrams of Logged Activities for Activity Feed
 ## Comment Logging 
