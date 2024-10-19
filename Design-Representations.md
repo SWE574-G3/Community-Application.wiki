@@ -11,6 +11,25 @@ This use case diagram illustrates the main actions available in an activity feed
 # Use Case Diagram for Recommendation System
 ![usecaseRecommendation](https://github.com/user-attachments/assets/0aa877e7-5db9-4adf-9b99-7a8ab57d0b90)
 
+# [Class Diagram For Activity Feed](![Class Diagram drawio](https://github.com/user-attachments/assets/fd3c830d-9d8b-42b7-a239-4d29c1058ed0))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Software Design for Recommendation Engine, Class and Sequence Diagrams
 
 ## Design Philosophy
@@ -42,4 +61,5 @@ Class Diagrams:
 Sequence Diagrams:
 
 ![sequence_diagrams](https://github.com/user-attachments/assets/17811075-49d7-475a-b7da-4fc2e726586d)
+
 
