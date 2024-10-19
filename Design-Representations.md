@@ -11,7 +11,7 @@ This use case diagram illustrates the main actions available in an activity feed
 # Use Case Diagram for Recommendation System
 ![usecaseRecommendation](https://github.com/user-attachments/assets/0aa877e7-5db9-4adf-9b99-7a8ab57d0b90)
 
-# [Class Diagram For Activity Feed](![Class Diagram drawio](https://github.com/user-attachments/assets/fd3c830d-9d8b-42b7-a239-4d29c1058ed0))
+# [Class Diagram For Activity Feed](![Class Diagram drawio](https://github.com/user-attachments/assets/b200facd-84cc-4607-a1d3-6c6460880212))
 
 
 
