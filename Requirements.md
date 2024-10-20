@@ -85,10 +85,9 @@ This is the Requirements Wiki-Page for the SWE574-G3 project. This page outlines
 - **PCR01**: The system shall allow users to post comments on individual posts, ensuring that each comment includes the user's username and timestamp.
 - **PCR02**: The system shall allow users to edit their comments within a specified timeframe after posting, maintaining a history of the original - comment.
 - **PCR03**: The system shall allow users to delete their comments, removing them from the post immediately and updating the comment count accordingly.
-- **PCR04**: The system shall allow users to reply to comments, creating a threaded discussion that displays replies in a nested format.
-- **PCR05**: The system shall display the total number of comments for each post, updating in real-time as users add or delete comments.
-- **PCR06**: The system shall allow users to upvote or downvote comments, influencing the comment's visibility and ranking within the discussion thread.
-- **PCR07**: The system shall implement a moderation feature that allows designated moderators to remove inappropriate comments and manage comment threads effectively.
+- **PCR04**: The system shall display the total number of comments for each post, updating in real-time as users add or delete comments.
+- **PCR05**: The system shall allow users to upvote or downvote comments, influencing the comment's visibility and ranking within the discussion thread.
+- **PCR06**: The system shall implement a moderation feature that allows designated moderators to remove inappropriate comments and manage comment threads effectively.
 
 **PCR08**: The system shall provide users with the option to report comments that violate community guidelines, triggering a review process by moderators.
 
