@@ -80,6 +80,22 @@ This is the Requirements Wiki-Page for the SWE574-G3 project. This page outlines
 - **RR05:** The system shall allow users to filter posts in the recommendation section by most liked, most commented, or most recent posts.
 - **RR06:** When a user creates a new community, the system shall require the user to select at least three predefined tags provided by the system.
 
+### Commenting Feature Requirements
+
+- **PCR01**: The system shall allow users to post comments on individual posts, ensuring that each comment includes the user's username and timestamp.
+- **PCR02**: The system shall allow users to edit their comments within a specified timeframe after posting, maintaining a history of the original - comment.
+- **PCR03**: The system shall allow users to delete their comments, removing them from the post immediately and updating the comment count accordingly.
+- **PCR04**: The system shall allow users to reply to comments, creating a threaded discussion that displays replies in a nested format.
+- **PCR05**: The system shall display the total number of comments for each post, updating in real-time as users add or delete comments.
+- **PCR06**: The system shall allow users to upvote or downvote comments, influencing the comment's visibility and ranking within the discussion thread.
+- **PCR07**: The system shall implement a moderation feature that allows designated moderators to remove inappropriate comments and manage comment threads effectively.
+
+**PCR08**: The system shall provide users with the option to report comments that violate community guidelines, triggering a review process by moderators.
+
+**PCR09**: The system shall notify users of replies to their comments through a notification system, encouraging engagement in discussions.
+
+**PCR10**: The system shall allow users to sort comments by various criteria, such as "Top," "New," and "Old," enhancing the user experience in navigating comment threads.
+
 
 ### Activity Feed Requirements
 <a name="Significant-User-Action"></a>
