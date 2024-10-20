@@ -2,6 +2,12 @@
 
 ![communitter-er](https://github.com/user-attachments/assets/9e713655-e9ac-4fa1-a5e8-cb0b4ffd9822)
 
+
+* vote_type will be "upvote", "downvote".
+* action in activity_feed table will be "join", "leave", "post_upvote", "post_downvote", "comment_upvote", "comment_downvote", "new_post", "new_comment", "profile_update".
+* For post_upvote, post_downvote and new_post post_id will be needed.
+* For comment_upvote, comment_downvote and new_comment comment_id will be needed.
+
 # Use Case Diagram for Activity Feed System
 This use case diagram illustrates the main actions available in an activity feed system for a community application. In this system, users can interact with the community by joining, posting content, commenting on posts, liking posts, and updating their profiles. These actions reflect the core engagement features, allowing users to participate actively and personalize their presence in the community. Additionally, users can view the activity feed to keep track of recent interactions and filter the feed to show specific activities based on their preferences, enhancing the user experience by making the feed more relevant.
 
