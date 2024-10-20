@@ -13,6 +13,11 @@ Selim is presented this page after he picks "Interests" tab on the community vie
 
 ![image](https://github.com/user-attachments/assets/7b556853-b4ef-4e3d-b979-55450ed35e28)
 
+### Screen 3: Recommended Communities Screen
+Selim decides to navigate to Community Discovery from the side menu. He is presented with communities similar to his interests.
+
+![image](https://github.com/user-attachments/assets/c837eecb-67cd-45a7-b1e5-5c7b98c762e0)
+
 
 ## Activity Stream Mock-Up
 
