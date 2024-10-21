@@ -53,3 +53,12 @@ This screen is for Community Owner or Moderator to list and manage community inv
 This screen is for sending new invitations to a user. Ahmet needs to fill "Username or Email" field as "shelby61" which is a username in the app, choose "Role" as "Member" and then tap on "Invite" button to send the invitation. Ahmet may close the popup by tapping on "Cancel" button.
 
 ![community_new_invitation](https://github.com/user-attachments/assets/e839a3e9-0312-4d32-ac8c-d7a56f9c5717)
+
+
+## Community Post Comment
+
+Selim decides to check one of the posts that was recommended to him about someone travelling with their pets. He sees the comments with up votes and down votes. The comments are listed reverse chronological order.
+
+![image](https://github.com/user-attachments/assets/922cf377-be32-403c-a719-d292d1723e6f)
+
+
