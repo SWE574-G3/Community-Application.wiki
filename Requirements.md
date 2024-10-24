@@ -143,7 +143,6 @@ This is the Requirements Wiki-Page for the SWE574-G3 project. This page outlines
 - **SUA 2:** Commenting on an existing post.
 - **SUA 3:** Liking a post or a comment.
 - **SUA 4:** Joining the community as a new member.
-- **SUA 5:** Updating a profile, such as changing an avatar or description.
 
 <a id="action-type"></a>
 ### Action Types to be Filtered in Activity Feed Mentioned in [Activity Feed Requirements](#Activity-Feed-Requirements)
