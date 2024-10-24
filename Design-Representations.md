@@ -56,11 +56,11 @@ To carry this flow one step further, application aims to widen the range of reco
 
 Post recommendation sequence diagrams are not included as they are expected to have the identical or very similar workflow to the community recommendation steps. 
 
-Class Diagrams:
+### Recommendation Class Diagrams:
 
 ![class_diagrams](https://github.com/user-attachments/assets/b4c43ea8-5da0-4ba8-9098-2d62f97d9998)
 
-Sequence Diagrams:
+### Recommendation Sequence Diagrams:
 
 ![sequence_diagrams](https://github.com/user-attachments/assets/17811075-49d7-475a-b7da-4fc2e726586d)
 
