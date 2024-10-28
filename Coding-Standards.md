@@ -66,9 +66,9 @@ All branches must be created from the `dev` branch. The `main` branch serves as 
 When an issue is completed, follow these steps to create a pull request:
 
 1. **Pull Request Title**  
-   The title must include the issue number and a brief description of the changes.  
+   The title must include the issue type ( DEV, BUGFIX, BACKEND, FRONTEND) issue number and a brief description of the changes.  
    **Example:**  
-   `Issue 12: Created post comment functionality`
+   `[DEV][BACKEND] Issue 12: Created post comment functionality`
 
 2. **Pull Request Description**  
    Provide a summary of the changes made in the branch.  
