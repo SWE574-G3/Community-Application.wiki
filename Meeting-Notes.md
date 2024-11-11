@@ -184,3 +184,55 @@ Herkes local development environment kurup ve pushlayıp ayağa kaldırsın. En 
 - **Yunus Emre**: Update the ER diagram based on new features and changes discussed. **Deadline**: 23.10.2024
 - **Team**: Open individual issues for the identified missing features.
 - **Team**: Each member will prepare and practice their section for the project presentation.
+
+
+## Meeting Notes 6:
+
+- **Date**: 11.11.2024
+- **Place of Meeting**: Zoom
+- **Participants**: Whole Team
+
+### Meeting Agenda:
+1. Review of Completed Features and Pending Tasks
+2. Database Population Using Scripts
+3. Unit Testing and Task Segregation
+4. Mobile-View Adjustments and Required Imports
+5. Data Population for Recommendation and Activity Stream
+6. Error Handling System
+7. Testing and Bug Reproduction
+8. Merging Development Branch to Main
+
+### Discussion:
+
+**1** - Review of Completed Features and Pending Tasks  
+- Each participant provided updates on the features they’ve worked on, and we discussed what is missing in terms of frontend implementation for activity, invitations, and the global image system. The global image system will be merged soon, and there is confidence in the progress so far.
+
+**2** - Database Population Using Scripts  
+- The team discussed the use of scripts to populate the database, which is being done for various features, ensuring data consistency for testing and further feature development.
+
+**3** - Unit Testing and Task Segregation  
+- We addressed the need for unit testing, focusing on segregating tasks to make the implementation smoother. Discussions were held on how to write the necessary unit tests for the newly added features.
+
+**4** - Mobile-View Adjustments and Required Imports  
+- The adjustments needed for mobile-view were reviewed, specifically what imports would be required to support responsiveness and better user experience across devices.
+
+**5** - Data Population for Recommendation and Activity Stream  
+- The population of data for recommendation systems and activity streams was discussed, emphasizing the importance of real and diverse data for accurate testing and feature validation.
+
+**6** - Error Handling System  
+- It was noted that there is a global error handling infrastructure in place. Using the code `dispatch(setErrorMessage(string))`, error pop-ups are displayed on the frontend, which should be user-friendly and understandable.
+
+**7** - Testing and Bug Reproduction  
+- The team is revisiting the application to test the new features and reproduce previously reported bugs, ensuring that they are resolved with the latest updates.
+
+**8** - Merging Development Branch to Main  
+- The decision was made to merge the development branch into the main branch after thorough testing and bug verification.
+
+### Actions:
+- **Ahmet Dolma**: Finalize reporting system and image frontend.
+- **Ahmet Özmüş**: Implement enum-template relation and finalize integration.
+- **Nilay Aydın**: Complete advanced search integration and activity stream frontend.
+- **Mehmet Oğuz Özüer**: Implement comment deletion and editing functionality.
+- **Cankut Er**: Continue with community and post recommendation development.
+- **Team**: Complete unit tests for respective features.
+- **Team**: Prepare for final testing before merging to main.
