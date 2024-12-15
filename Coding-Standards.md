@@ -91,3 +91,25 @@ When an issue is completed, follow these steps to create a pull request:
    Once `dev` is stabilized, it will be merged into `main` for releases.
 
 ---
+
+## Deployment Procedure
+Docker compose has been leveraged to handle the deployment of the project. It consists of three images, where they are backend, frontend and postgresql. Custom dockerfiles have been created for backend and frontend images whereas existing postgres image has been used. Networking and communication between layers are mainly handled via env variables and docker network stack, details can be inspected in docker compose file [here.](https://github.com/SWE574-G3/SWE-574-G3/blob/main/Communitter/docker-compose.yml)
+
+### Deployment Steps:
+
+1. SSH into the virtual machine through Google Compute Engine dashboard.
+2. Use command 'sudo su' to switch to the root user and 'cd /' to move up to root directory.
+3. If repository does not exists, clone the repository; else 'cd <repository directory' and pull the latest changes of the target branch ('git checkout <branch-name>' then 'git pull').
+4. 'cd <Repository>/communitter-frontend/src/utilities/config.js' and 'vi config.js'.
+5. Update the 'url' variable to have public IP of the Google Compute Engine(Public IP can be found in the list of instances on the google compute engine dashboard).
+6. 'cd <Repository>/Communitter'
+8. 'docker compose down' if there is already a deployment running ('docker ps' command to check existing containers).
+7. Finally, run 'docker compose up' command
+
+### Important Note on Docker re-using already existing images
+For each 'docker compose up' invocation, docker uses the existing images in local image repository. If there are images of components, running 'docker compose up' alone will not take new changes into consideration, as the command will make use of current images built for previous versions. In order to solve the problem, it is required to remove the existing images first and then ramp up the new containers.
+
+1. 'docker images' to see the list of existing images
+2. 'docker rmi <image-name>' to remove an existing image (You can input multiple image names separated by space to remove at once)
+3. 'docker compose up' should now properly build a new images with latest changes
+
