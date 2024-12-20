@@ -61,4 +61,16 @@ Selim decides to check one of the posts that was recommended to him about someon
 
 ![image](https://github.com/user-attachments/assets/922cf377-be32-403c-a719-d292d1723e6f)
 
+## User Followers and Followings
+
+### Screen 1: Followers and Followings on User Page
+
+Selim decides to check Neyzen's profile and sees her followers and followings. He can follow, if he likes her profile.
+![image](https://github.com/user-attachments/assets/75bfbeb7-d436-4023-b1e6-e73402da8675)
+
+### Screen 2: Followers and Followings
+
+If he wishes, Selim can check her followers and followings by clicking on sections on her page.
+![image](https://github.com/user-attachments/assets/54e043b2-8f52-4ba5-b89c-7736ced2fef4)
+![image](https://github.com/user-attachments/assets/7aaaf8b9-18c1-4d2c-a04d-b970492ed6a3)
 
